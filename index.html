@@ -10,7 +10,7 @@
   body { margin: 0; background: var(--bg); color: var(--ink); line-height: 1.55;
          font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
   .bar { height: 10px; background: repeating-linear-gradient(-45deg, #f2b705 0 14px, #2a2140 14px 28px); }
-  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
+  main { overflow-wrap: anywhere; max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; }
   section.lang { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 8px 20px 20px; margin-bottom: 28px; }
   h1 { font-size: 1.6rem; margin: 18px 0 4px; } h2 { font-size: 1.15rem; margin-top: 1.8em; color: var(--accent); }
   a { color: #b8480b; } code { font-size: .92em; }
@@ -24,104 +24,72 @@
 <body>
 <div class="bar"></div>
 <main>
-<section class="lang">
+<section class="lang" id="en">
 <h1>Pet Heist – Privacy Policy</h1>
-<p class="small">Last updated: 4 December 2026 · <a href="#de">Deutsche Fassung weiter unten</a></p>
-
-<p>Pet Heist ("the game", package <code>com.acidsstudio.petheist</code>) is published by Acids Studio.
-This page explains which data is processed when you play.</p>
+<p class="small">Updated 12 December 2026 · <a href="#de" lang="de">Zur deutschen Fassung</a></p>
+<p>Pet Heist (<code>com.acidsstudio.petheist</code>) is a game by Acids Studio. You can play the missions offline without registering. <strong>Versions up to and including 0.3.1 have no advertising or in-app purchases.</strong> The sections on ads and purchases apply only to later versions that offer those features.</p>
 
 <h2>Who is responsible</h2>
-<p>Acids Studio, the games brand of Acids Media, Jan Saurer<br>E-mail: <a href="mailto:acidsstudio@gmail.com">acidsstudio@gmail.com</a><br>Postal address and further details: <a href="https://acidsmedia.de/impressum.html">legal notice (Impressum)</a></p>
+<p>Acids Studio, the games brand of Acids Media, Jan Saurer<br>
+<a href="mailto:acidsstudio@gmail.com">acidsstudio@gmail.com</a> · <a href="https://acidsmedia.de/impressum.html">Address and legal notice</a></p>
 
-<h2>The short version</h2>
-<ul>
-  <li>The game has no account and no registration. We do not ask for your name, e-mail address, contacts, photos or location.</li>
-  <li>The game contains no ads, no in-app purchases and no analytics or tracking.</li>
-  <li>Your progress (missions, stars, coins, cats, hideout and settings such as sound and vibration) is stored only on your device.</li>
-  <li>The game does not need an internet connection and sends nothing to us. We do not run servers that collect your data.</li>
-  <li>The game is not directed at children under 13.</li>
-</ul>
+<h2>Playing, saving and sharing</h2>
+<p>Your missions, stars, coins, cats, hideout, local game statistics and preferences are stored on your device. We do not operate an online account service for the game. System backups depend on your device settings. Short vibrations are optional and can be turned off in the game.</p>
+<p>When you share a results card, the game creates a picture from the game scene and your result. Android stores a temporary copy in the app cache and gives the app you select access to that picture. We do not need access to your camera, personal photo library or contacts. The service you choose handles copies you send under its own policy.</p>
+<p>In test versions you can copy a report to the clipboard. It contains information such as the game version, attempts and scores. We only receive it if you send it to us. We use your message and contact address to respond to you and investigate issues.</p>
 
-<h2>Test feedback</h2>
-<p>The pause menu has a button "Copy test data". It copies a short text about your play (missions played,
-tries, stars, coins; no device or personal identifiers) to your clipboard. Nothing is sent automatically: only if you paste the text into a message to us
-do we receive it, and we use it only to improve the game. Ask us at any time to delete it.</p>
+<h2>Advertising and your choices</h2>
+<p>In versions with ads we use Google AdMob. There may be ads between missions and voluntary videos for an in-game benefit. The ad removal purchase stops automatic full-screen ads. Watching a reward video remains optional.</p>
+<p>Google’s User Messaging Platform (UMP) checks which choices must be offered and can save your privacy preferences on your device. Where consent is required, the game asks for it before the relevant processing. You can refuse and keep playing. In Settings, open the privacy options to review or withdraw your choice at any time where the consent form is available. Withdrawal does not affect processing that has already taken place.</p>
+<p>To deliver and measure ads and prevent fraud, Google and the advertising partners listed in the privacy options may process your IP address, approximate region inferred from it, device and app identifiers, the advertising ID where allowed, technical diagnostics and interactions such as ad views, taps and video playback. The game does not request access to the device’s location services. Android lets you reset or delete your advertising ID in the system settings.</p>
+<p>On iOS, if a version requests tracking across other companies’ apps or sites, Apple’s App Tracking Transparency (ATT) prompt asks permission first. You can decline or change your decision under Privacy &amp; Security in iOS Settings. Without permission, we do not use the IDFA for tracking. <a href="https://developer.apple.com/app-store/user-privacy-and-data-use/">Apple’s explanation of tracking</a> and <a href="https://policies.google.com/technologies/partner-sites?hl=en">how Google processes partner data</a> provide more information.</p>
 
-<h2>Engine and store</h2>
-<p>The game is built with the Unity engine. Unity Technologies may receive basic technical data from the app (such as
-device model, operating system and crash information) to keep the engine working. The game is distributed through Google Play;
-Google processes data for downloads and updates under its own privacy policy:
-<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+<h2>Purchases and downloads</h2>
+<p>Google Play or, where available, the Apple App Store handles downloads, updates, payments and refunds. We do not receive your card or bank details or keep a separate payment database. The game uses store information such as product ID, purchase status and a signed receipt or purchase token to check and restore non-consumable purchases. A local entitlement can persist between sessions. After reinstalling, restore purchases with the same store account. The store keeps its own records under the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a> or <a href="https://www.apple.com/legal/privacy/data/en/app-store/">App Store privacy notice</a>.</p>
 
-<h2>Vibration</h2>
-<p>The game uses your phone's vibration for short feedback. This needs the vibration permission and processes no personal data.
-You can switch it off in the game.</p>
+<h2>Purposes, legal bases and providers</h2>
+<p>Where the GDPR applies, we process data needed to deliver the game, restore paid features or fulfil a contract under Article 6(1)(b). We rely on consent for optional processing requiring permission, including personalised ads, under Article 6(1)(a). We rely on Article 6(1)(f) for our legitimate interests in supporting players, fixing errors and preventing abuse where these are not outweighed by your rights. Legal record-keeping duties, where applicable, are based on Article 6(1)(c). For storage or access on your device requiring consent in Germany, section 25(1) TDDDG applies. Strictly necessary operations are covered by section 25(2) TDDDG.</p>
+<p>Pet Heist uses Unity. Information about Unity services is in the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity privacy notice</a>. Our providers may process data outside the European Economic Area, including in the US. The applicable arrangements depend on the provider and may include adequacy decisions or standard contractual clauses. Contact us for details. See also <a href="https://policies.google.com/privacy/frameworks?hl=en">Google’s transfer safeguards</a> and <a href="https://www.apple.com/legal/privacy/en-ww/">Apple’s privacy policy</a>.</p>
 
-<h2>Storage and deletion</h2>
-<p>Your game progress is stored on your device and is deleted when you clear the app data or uninstall the game. Since we hold
-no personal data on servers of our own, there is nothing we could delete for you there. You can still write to us at any time.</p>
-
-<h2>Children</h2>
-<p>The game is intended for players aged 13 and older and is not directed at children.</p>
-
-<h2>Your rights</h2>
-<p>Under the GDPR you have the right of access, rectification, erasure, restriction, data portability and objection, and the
-right to lodge a complaint with a data protection authority. Write to us at
-<a href="mailto:acidsstudio@gmail.com">acidsstudio@gmail.com</a>.</p>
-
-<h2>Changes</h2>
-<p>If the game changes (for example if ads or purchases are added), we update this page first. The date at the top shows the latest version.</p>
+<h2>Retention and your rights</h2>
+<p>You can clear game data or uninstall the app to delete its local save. Clearing the app cache removes temporary pictures. These actions do not delete copies shared with others or your store records. We keep feedback only as long as needed for the request or issue, unless a legal duty requires longer retention. Advertising and store providers describe their own retention practices in the notices linked above.</p>
+<p>Where applicable, you may request access, correction, erasure, restriction or portability of your data, object to processing based on legitimate interests and withdraw consent. You may complain to a data protection authority. Contact <a href="mailto:acidsstudio@gmail.com">acidsstudio@gmail.com</a> for help, including deletion of submitted feedback. See the <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng">GDPR</a> and <a href="https://www.gesetze-im-internet.de/ttdsg/__25.html">section 25 TDDDG</a>.</p>
+<h2>Age and updates</h2>
+<p>The game is intended for players aged 13 and over. It is not directed at children under 13. We update this notice when the features or data processing change.</p>
 </section>
 
 <section class="lang" id="de" lang="de">
 <h1>Pet Heist – Datenschutzerklärung</h1>
-<p class="small">Stand: 4. Dezember 2026</p>
-
-<p>Pet Heist („das Spiel“, Paket <code>com.acidsstudio.petheist</code>) wird von Acids Studio veröffentlicht.
-Diese Seite erklärt, welche Daten beim Spielen verarbeitet werden.</p>
+<p class="small">Stand 12. Dezember 2026 · <a href="#en" lang="en">English version</a></p>
+<p>Pet Heist (<code>com.acidsstudio.petheist</code>) ist ein Spiel von Acids Studio. Du kannst die Missionen ohne Anmeldung und offline spielen. <strong>Die Versionen bis einschließlich 0.3.1 enthalten weder Werbung noch In-App-Käufe.</strong> Die Abschnitte über Anzeigen und Käufe gelten nur für spätere Versionen, die diese Funktionen anbieten.</p>
 
 <h2>Verantwortlich</h2>
-<p>Acids Studio, die Games-Marke von Acids Media, Jan Saurer<br>E-Mail: <a href="mailto:acidsstudio@gmail.com">acidsstudio@gmail.com</a><br>Anschrift und weitere Angaben: <a href="https://acidsmedia.de/impressum.html">Impressum</a></p>
+<p>Acids Studio, die Spielemarke von Acids Media, Jan Saurer<br>
+<a href="mailto:acidsstudio@gmail.com">acidsstudio@gmail.com</a> · <a href="https://acidsmedia.de/impressum.html">Anschrift und Impressum</a></p>
 
-<h2>Kurz gesagt</h2>
-<ul>
-  <li>Das Spiel hat kein Konto und keine Anmeldung. Wir fragen nicht nach Name, E-Mail-Adresse, Kontakten, Fotos oder Standort.</li>
-  <li>Das Spiel enthält keine Werbung, keine In-App-Käufe und keine Analyse- oder Tracking-Dienste.</li>
-  <li>Dein Spielstand (Missionen, Sterne, Münzen, Katzen, Versteck und Einstellungen wie Ton und Vibration) liegt nur auf deinem Gerät.</li>
-  <li>Das Spiel braucht kein Internet und sendet nichts an uns. Wir betreiben keine eigenen Server, die Daten von dir sammeln.</li>
-  <li>Das Spiel richtet sich nicht an Kinder unter 13 Jahren.</li>
-</ul>
+<h2>Spielen, Speichern und Teilen</h2>
+<p>Dein Gerät speichert Missionen, Sterne, Münzen, Katzen, Versteck, lokale Spielstatistiken und Einstellungen. Wir führen für das Spiel keine Onlinekonten. Ob dein Betriebssystem Sicherungskopien erstellt, hängt von den Geräteeinstellungen ab. Kurze Vibrationen kannst du im Spiel abschalten.</p>
+<p>Wenn du eine Ergebniskarte teilst, erstellt das Spiel ein Bild aus der Spielszene und deinem Ergebnis. Android speichert es vorübergehend im Zwischenspeicher der App und gibt der von dir ausgewählten App Zugriff auf dieses Bild. Wir brauchen keinen Zugriff auf Kamera, persönliche Fotos oder Kontakte. Für weitergegebene Kopien gelten die Regeln des gewählten Dienstes.</p>
+<p>In Testversionen kannst du einen Bericht in die Zwischenablage kopieren. Er enthält etwa Spielversion, Versuche und Ergebnisse. Erst wenn du ihn uns schickst, erhalten wir ihn. Wir verwenden deine Nachricht und Kontaktadresse, um dir zu antworten und Fehler zu untersuchen.</p>
 
-<h2>Test-Rückmeldung</h2>
-<p>Das Pausenmenü hat den Knopf „Testdaten kopieren“. Er kopiert einen kurzen Text über dein Spiel (gespielte
-Missionen, Versuche, Sterne, Münzen; keine Geräte- oder Personenkennungen) in deine Zwischenablage. Es wird nichts automatisch gesendet: Nur wenn du den Text in
-eine Nachricht an uns einfügst, erhalten wir ihn, und wir nutzen ihn nur, um das Spiel zu verbessern. Auf Wunsch löschen wir ihn jederzeit.</p>
+<h2>Werbung und deine Wahl</h2>
+<p>In Versionen mit Werbung nutzen wir Google AdMob. Zwischen Missionen können Anzeigen erscheinen. Für einen Spielvorteil kannst du freiwillig ein Video ansehen. Der Kauf „Werbefrei“ schaltet automatische Vollbildanzeigen ab. Belohnungsvideos bleiben freiwillig.</p>
+<p>Die User Messaging Platform (UMP) von Google prüft, welche Auswahlmöglichkeiten angeboten werden müssen, und kann deine Datenschutzauswahl auf dem Gerät speichern. Wo eine Einwilligung nötig ist, fragt das Spiel vor der jeweiligen Verarbeitung danach. Du kannst ablehnen und weiterspielen. Öffne in den Einstellungen die Datenschutzoptionen, um deine Auswahl jederzeit zu prüfen oder zu widerrufen, wenn das Einwilligungsformular verfügbar ist. Der Widerruf wirkt für die Zukunft.</p>
+<p>Für Auslieferung, Erfolgsmessung und Schutz vor Betrug können Google und die in den Datenschutzoptionen aufgeführten Werbepartner deine IP-Adresse, die daraus geschätzte ungefähre Region, Geräte- und App-Kennungen, soweit zulässig die Werbe-ID, technische Diagnosedaten sowie Interaktionen mit Anzeigen verarbeiten. Dazu zählen Aufrufe, Berührungen und die Wiedergabe von Videos. Das Spiel fragt keine Berechtigung für die Standortdienste des Geräts ab. Unter Android kannst du die Werbe-ID in den Systemeinstellungen zurücksetzen oder löschen.</p>
+<p>Falls eine iOS-Version deine Aktivitäten über Apps oder Websites anderer Unternehmen hinweg verfolgen möchte, fragt sie vorher über Apples App Tracking Transparency (ATT) um Erlaubnis. Du kannst ablehnen oder die Auswahl in den iOS-Einstellungen unter „Datenschutz &amp; Sicherheit“ ändern. Ohne Zustimmung verwenden wir die IDFA nicht für Tracking. Einzelheiten findest du bei <a href="https://developer.apple.com/app-store/user-privacy-and-data-use/">Apple zum Thema Tracking</a> und bei <a href="https://policies.google.com/technologies/partner-sites?hl=de">Google zur Datenverarbeitung in Partner-Apps</a>.</p>
 
-<h2>Engine und Store</h2>
-<p>Das Spiel ist mit der Unity-Engine gebaut. Unity Technologies kann einfache technische Daten aus der App erhalten (etwa
-Gerätemodell, Betriebssystem und Absturzinformationen), damit die Engine funktioniert. Das Spiel wird über Google Play verteilt;
-Google verarbeitet Daten für Downloads und Updates nach eigener Datenschutzerklärung:
-<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+<h2>Käufe und Downloads</h2>
+<p>Google Play oder, soweit verfügbar, der Apple App Store wickeln Downloads, Aktualisierungen, Zahlungen und Erstattungen ab. Wir erhalten keine Karten- oder Bankdaten und führen keine eigene Zahlungsdatenbank. Um dauerhafte Käufe zu prüfen und wiederherzustellen, verarbeitet das Spiel Angaben aus dem Store, etwa Produktkennung, Kaufstatus und einen signierten Beleg oder eine Kaufkennung. Das Gerät kann die Freischaltung für spätere Sitzungen speichern. Nach einer Neuinstallation kannst du Käufe mit demselben Store-Konto wiederherstellen. Der jeweilige Store führt eigene Aufzeichnungen gemäß den <a href="https://policies.google.com/privacy?hl=de">Datenschutzhinweisen von Google</a> oder den <a href="https://www.apple.com/legal/privacy/data/de/app-store/">Datenschutzhinweisen zum App Store</a>.</p>
 
-<h2>Vibration</h2>
-<p>Das Spiel nutzt die Vibration deines Handys für kurze Rückmeldungen. Dafür braucht es die Vibrations-Berechtigung; es werden
-keine personenbezogenen Daten verarbeitet. Du kannst sie im Spiel ausschalten.</p>
+<h2>Zwecke, Rechtsgrundlagen und Dienstleister</h2>
+<p>Im Anwendungsbereich der DSGVO verarbeiten wir erforderliche Daten für die Bereitstellung des Spiels, die Wiederherstellung bezahlter Funktionen oder die Vertragserfüllung nach Art. 6 Abs. 1 Buchst. b. Bei einwilligungspflichtigen Funktionen wie personalisierter Werbung ist die Grundlage deine Einwilligung nach Art. 6 Abs. 1 Buchst. a. Für Spielerbetreuung, Fehlerbehebung und Missbrauchsschutz berufen wir uns auf unsere berechtigten Interessen nach Art. 6 Abs. 1 Buchst. f, soweit deine Rechte nicht überwiegen. Gesetzliche Aufbewahrungspflichten beruhen gegebenenfalls auf Art. 6 Abs. 1 Buchst. c. Für einwilligungspflichtige Speicherungen oder Zugriffe auf dein Gerät in Deutschland gilt § 25 Abs. 1 TDDDG. Für unbedingt erforderliche Vorgänge gilt § 25 Abs. 2 TDDDG.</p>
+<p>Pet Heist verwendet Unity. Informationen zu Diensten von Unity findest du im <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Datenschutzhinweis von Unity</a>. Dienstleister können Daten außerhalb des Europäischen Wirtschaftsraums verarbeiten, auch in den USA. Die Schutzmaßnahmen richten sich nach dem Anbieter. Dazu können Angemessenheitsbeschlüsse oder Standardvertragsklauseln gehören. Einzelheiten kannst du bei uns erfragen. Siehe auch <a href="https://policies.google.com/privacy/frameworks?hl=de">Googles Informationen zu Datenübermittlungen</a> und <a href="https://www.apple.com/legal/privacy/de-ww/">Apples Datenschutzrichtlinie</a>.</p>
 
-<h2>Speicherung und Löschung</h2>
-<p>Dein Spielstand liegt auf deinem Gerät und wird gelöscht, wenn du die App-Daten löschst oder das Spiel deinstallierst. Da wir
-keine personenbezogenen Daten auf eigenen Servern speichern, gibt es dort nichts zu löschen. Du kannst uns trotzdem jederzeit schreiben.</p>
-
-<h2>Kinder</h2>
-<p>Das Spiel ist für Spielerinnen und Spieler ab 13 Jahren gedacht und richtet sich nicht an Kinder.</p>
-
-<h2>Deine Rechte</h2>
-<p>Nach der DSGVO hast du das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch
-sowie das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. Schreib uns an
-<a href="mailto:acidsstudio@gmail.com">acidsstudio@gmail.com</a>.</p>
-
-<h2>Änderungen</h2>
-<p>Ändert sich das Spiel (zum Beispiel durch Werbung oder Käufe), passen wir diese Seite vorher an. Das Datum oben zeigt die aktuelle Fassung.</p>
+<h2>Speicherdauer und deine Rechte</h2>
+<p>Du kannst den lokalen Spielstand löschen, indem du die App-Daten löschst oder das Spiel deinstallierst. Beim Leeren des App-Zwischenspeichers werden dort gespeicherte Bilder entfernt. Kopien bei Empfängern und die Aufzeichnungen im Store bleiben davon unberührt. Wir bewahren Rückmeldungen nur so lange auf, wie wir sie für dein Anliegen oder die Fehlerbehebung benötigen, sofern keine gesetzliche Pflicht eine längere Aufbewahrung verlangt. Die Werbe- und Store-Anbieter erklären ihre eigenen Speicherfristen in den verlinkten Datenschutzhinweisen.</p>
+<p>Soweit die jeweiligen Voraussetzungen vorliegen, hast du das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung und Datenübertragbarkeit. Du kannst einer Verarbeitung aufgrund berechtigter Interessen widersprechen und deine Einwilligung widerrufen. Du darfst dich bei einer Datenschutzaufsichtsbehörde beschweren. Schreib uns an <a href="mailto:acidsstudio@gmail.com">acidsstudio@gmail.com</a>, auch wenn du eine eingesandte Rückmeldung löschen lassen möchtest. Hier findest du die <a href="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32016R0679">DSGVO</a> und <a href="https://www.gesetze-im-internet.de/ttdsg/__25.html">§ 25 TDDDG</a>.</p>
+<h2>Alter und Änderungen</h2>
+<p>Das Spiel richtet sich an Personen ab 13 Jahren. Es ist nicht für Kinder unter 13 Jahren bestimmt. Bei Änderungen der Funktionen oder der Datenverarbeitung passen wir diese Hinweise an.</p>
 </section>
 </main>
 </body>
